@@ -1,6 +1,6 @@
-# Step 0 – Prerequisites (5 min)
+# Step 0 – Prerequisites (pre-work, 5 min)
 
-Do this **before** the session if you can.
+Complete this **before** the 45-minute session. Project and model setup in [Step 1](01-setup-project-and-model.md) is also pre-work.
 
 ## ✅ You need
 

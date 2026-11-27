@@ -1,4 +1,6 @@
-# Step 2 – Create your first agent (10 min)
+# Step 2 – Create your first agent (8 min)
+
+**Session clock: 5–13 minutes.** Use the project and model you prepared in Steps 0–1.
 
 ## 2a. Create the agent
 

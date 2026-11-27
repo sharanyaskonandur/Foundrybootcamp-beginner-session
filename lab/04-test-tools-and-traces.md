@@ -1,4 +1,6 @@
-# Step 4 – Test each tool and read the trace (10 min)
+# Step 4 – Test each tool and read the trace (11 min)
+
+**Session clock: 31–42 minutes.** Spend about 7 minutes on prompts and 4 minutes on one conversation trace. Prioritize questions **1, 3, 4 and 5** (one for each tool), then question **6** to check that the agent does not invent products. Try question 2 only if time remains.
 
 ## 4a. One question per tool
 
@@ -24,7 +26,9 @@
 | 3 | Find the **tool calls** | Which tool from the toolbox ran, and what it returned |
 | 4 | Find the **model call** | Which model answered |
 
-## 4c. Improve with one line
+## 4c. Improve with one line (only if time remains)
+
+Skip this exercise if you have reached minute 42; reserve the final 3 minutes for cleanup.
 
 | # | Click / do | Type |
 |---|---|---|
@@ -33,4 +37,6 @@
 
 ✅ **Checkpoint:** you saw **four different tools** from one toolbox in the trace.
 
-➡️ Next: [Step 5 – Model router](05-model-router.md)
+➡️ Next in the 45-minute session: [Step 8 – Clean up](08-cleanup.md).
+
+After the session, optionally continue with [Step 5 – Model router](05-model-router.md), [Step 6 – More grounding](06-optional-more-grounding.md) or [Step 7 – Publish](07-publish.md). These are not part of the 45 minutes.

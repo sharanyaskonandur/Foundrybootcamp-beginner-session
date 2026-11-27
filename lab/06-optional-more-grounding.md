@@ -1,4 +1,6 @@
-# Step 6 (optional) – Ground on your own company data: Foundry IQ or SharePoint (10 min)
+# Step 6 (optional follow-up) – Ground on your own company data: Foundry IQ or SharePoint (10 min)
+
+**Outside the 45-minute session.** Start with the core agent and toolbox still available (or recreate them after cleanup). Model router is not required.
 
 File search is great for a few files. For **real company knowledge** you have two more options. Do this step only if your trainer has set up the prerequisites.
 

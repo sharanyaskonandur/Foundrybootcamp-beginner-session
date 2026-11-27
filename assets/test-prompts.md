@@ -1,6 +1,6 @@
 # Test prompts
 
-Try these in the agent Playground (Steps 4–5).
+For the **45-minute session**, use the prioritized prompts in [Step 4](../lab/04-test-tools-and-traces.md). The table below is a reference, not a checklist to finish live. Model router prompts belong to the [optional Step 5 follow-up](../lab/05-model-router.md); web and MCP prompts remain in the core lab.
 
 | # | Prompt | What a good answer looks like |
 |---|---|---|

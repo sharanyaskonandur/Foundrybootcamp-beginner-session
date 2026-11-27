@@ -9,8 +9,8 @@ Everything is done in the browser – no code, no SDK, no backend to deploy.
 | | |
 |---|---|
 | **Level** | Beginner |
-| **Time** | ~90 minutes (step 6 optional) |
-| **You need** | An Azure subscription and access to a Microsoft Foundry project |
+| **Time** | 45-minute session, with setup completed beforehand |
+| **You need** | An Azure subscription, a ready Foundry project and a deployed chat model (Steps 0–1) |
 | **You will build** | `Shopping-Assistant` – a prompt agent grounded on a small product catalog |
 
 ## What you will build
@@ -18,7 +18,7 @@ Everything is done in the browser – no code, no SDK, no backend to deploy.
 **Assignment:** *Shopping-Assistant helps Contoso Sports shoppers find products, explains store policies, checks live information, calculates totals – and helps store staff with Microsoft how-to questions.*
 
 ```
- Shopper / staff ──► Shopping-Assistant (prompt agent, model: model-router)
+ Shopper / staff ──► Shopping-Assistant (prompt agent, model: gpt-4.1-mini)
                           │  instructions: which tool to use when
                           ▼
               contoso-store-toolbox  (one MCP endpoint)
@@ -26,10 +26,9 @@ Everything is done in the browser – no code, no SDK, no backend to deploy.
                  ├─ Web search ──► live / general info, with sources
                  ├─ Code interpreter ──► totals and comparisons
                  └─ MCP: Microsoft Learn ──► official docs (existing MCP server)
-              (optional) Foundry IQ knowledge base · SharePoint site
-                          ▼
-   Publish ──► Microsoft Teams + Microsoft 365 Copilot · Copilot Studio · Responses / A2A endpoints
 ```
+
+**Optional follow-up, outside the 45 minutes:** model router, Foundry IQ / SharePoint grounding, and publishing to Teams / Microsoft 365 Copilot or connecting in Copilot Studio.
 
 ## How each step is written
 
@@ -38,18 +37,37 @@ Every step tells you exactly:
 - ⌨️ **what to type in chat** (in a grey box – copy and paste it)
 - 👀 **what you should see**
 
-## Lab steps
+## Before the session
+
+Complete [Step 0 – Prerequisites](lab/00-prerequisites.md) and [Step 1 – Project and model](lab/01-setup-project-and-model.md) beforehand. Allow at least 15 minutes, plus any deployment or access-resolution time.
+
+**Trainer checklist:** verify the chosen region supports the four toolbox tools, check participant permissions, and confirm model deployments and file uploads work before starting. If setup is incomplete, resolve it before the session rather than adding it to the 45-minute agenda.
+
+## 45-minute agenda
+
+| Elapsed time | Minutes | Activity | Guide |
+|---|---|---|---|
+| 0–5 | 5 | Introduce the shopping-assistant assignment and confirm everyone has a ready project/model | This README |
+| 5–13 | 8 | Create the agent, paste instructions and try the first chat | [Step 2](lab/02-create-your-first-agent.md) |
+| 13–31 | 18 | Build and attach the four-tool toolbox | [Step 3](lab/03-build-the-toolbox.md) |
+| 31–42 | 11 | Try one prompt per tool, check grounding and inspect a trace | [Step 4](lab/04-test-tools-and-traces.md) |
+| 42–45 | 3 | Recap and clean up lab-owned resources | [Step 8](lab/08-cleanup.md) |
+| **Total** | **45** | **Setup and optional follow-ups are not included** | |
+
+Finish the core path at **Step 4 → Step 8**. Do not deploy model router, connect company data or publish during this session.
+
+## Lab guides
 
 | Step | What you do | Guide |
 |---|---|---|
-| 0 | Check prerequisites | [lab/00-prerequisites.md](lab/00-prerequisites.md) |
-| 1 | Set up your Foundry project and deploy a model | [lab/01-setup-project-and-model.md](lab/01-setup-project-and-model.md) |
+| 0 | **Pre-work:** check prerequisites | [lab/00-prerequisites.md](lab/00-prerequisites.md) |
+| 1 | **Pre-work:** set up your Foundry project and deploy a model | [lab/01-setup-project-and-model.md](lab/01-setup-project-and-model.md) |
 | 2 | Create your first agent | [lab/02-create-your-first-agent.md](lab/02-create-your-first-agent.md) |
 | 3 | Build the **toolbox** for the agent's assignment (File search, Web search, Code interpreter, Microsoft Learn **MCP**) | [lab/03-build-the-toolbox.md](lab/03-build-the-toolbox.md) |
 | 4 | Test each tool and read the **trace** | [lab/04-test-tools-and-traces.md](lab/04-test-tools-and-traces.md) |
-| 5 | Let Foundry pick the model with **model router** | [lab/05-model-router.md](lab/05-model-router.md) |
-| 6 | *(Optional)* Ground on company data: **Foundry IQ** or **SharePoint** | [lab/06-optional-more-grounding.md](lab/06-optional-more-grounding.md) |
-| 7 | **Publish** to Teams / Microsoft 365 Copilot and connect in **Copilot Studio** | [lab/07-publish.md](lab/07-publish.md) |
+| 5 | **Optional follow-up:** let Foundry pick the model with **model router** | [lab/05-model-router.md](lab/05-model-router.md) |
+| 6 | **Optional follow-up:** ground on company data with **Foundry IQ** or **SharePoint** | [lab/06-optional-more-grounding.md](lab/06-optional-more-grounding.md) |
+| 7 | **Optional follow-up:** publish to Teams / Microsoft 365 Copilot and connect in **Copilot Studio** | [lab/07-publish.md](lab/07-publish.md) |
 | 8 | Clean up | [lab/08-cleanup.md](lab/08-cleanup.md) |
 
 ## Files you will use
@@ -59,7 +77,7 @@ Every step tells you exactly:
 | [assets/agent-instructions.txt](assets/agent-instructions.txt) | Steps 2 and 3 | Copy–paste instructions for the agent |
 | [assets/products.md](assets/products.md) | Step 3 (File search) | Sample product catalog (fictional) |
 | [assets/store-policies.md](assets/store-policies.md) | Step 3 (File search) | Sample returns & delivery policy (fictional) |
-| [assets/test-prompts.md](assets/test-prompts.md) | Steps 4–5 | Prompts to try |
+| [assets/test-prompts.md](assets/test-prompts.md) | Step 4; optional Step 5 | Core and follow-up prompts to try |
 
 ## Key ideas (in one line each)
 

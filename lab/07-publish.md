@@ -1,4 +1,6 @@
-# Step 7 – Publish: Teams, Microsoft 365 Copilot and Copilot Studio (15 min)
+# Step 7 (optional follow-up) – Publish: Teams, Microsoft 365 Copilot and Copilot Studio (15 min)
+
+**Outside the 45-minute session.** Start with the tested core agent still available (or recreate it after cleanup), and confirm publishing permissions beforehand. Model router and company grounding are not required.
 
 You built and tested the agent in the Playground. Now put it **where people already work**.
 

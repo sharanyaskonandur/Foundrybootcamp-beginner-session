@@ -1,4 +1,6 @@
-# Step 5 – Let Foundry pick the model: model router (10 min)
+# Step 5 (optional follow-up) – Let Foundry pick the model: model router (10 min)
+
+**Outside the 45-minute session.** The core lab uses `gpt-4.1-mini`; it does not require model router. Continue only if you kept your lab resources, or recreate the core agent and toolbox after cleanup.
 
 ## What is it? (1 minute)
 

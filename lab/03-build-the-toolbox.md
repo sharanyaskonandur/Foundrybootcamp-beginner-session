@@ -1,4 +1,6 @@
-# Step 3 – Build the toolbox for your agent's assignment (15 min)
+# Step 3 – Build the toolbox for your agent's assignment (18 min)
+
+**Session clock: 13–31 minutes.** Keep all four tools below; model router, company grounding and publishing are outside this session. If an upload or connection blocks progress, ask the trainer for help rather than starting an optional topic.
 
 ## Your agent's assignment
 

@@ -1,4 +1,6 @@
-# Step 1 – Create a project and deploy a model (10 min)
+# Step 1 – Create a project and deploy a model (pre-work, 10 min)
+
+Complete this **before** the 45-minute session. Allow extra time for deployment or permission issues; the live session starts with a ready project and model.
 
 > Already have a project with a chat model? Write down the deployment name and go to [Step 2](02-create-your-first-agent.md).
 
